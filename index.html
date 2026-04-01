@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VynnHost Pro | Space Station v2</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+
+        :root {
+
+            --space-bg: #05050a;
+
+            --neon-blue: #00f2fe;
+
+            --neon-purple: #bc13fe;
+
+            --laser-red: #ff073a;
+
+            --glass: rgba(255, 255, 255, 0.05);
+
+        }
+
+        body {
+
+            background: var(--space-bg);
+
+            color: white;
+
+            font-family: 'Segoe UI', sans-serif;
+
+            margin: 0;
+
+            overflow-x: hidden;
+
+            display: flex;
+
+            justify-content: center;
+
+            padding: 30px 15px;
+
+        }
+
+        /* EFEK BINTANG JATUH */
+
+        .stars-container {
+
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+
+            z-index: -1; background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+
+        }
+
+        .container { width: 100%; max-width: 450px; z-index: 10; }
+
+        /* PROFILE */
+
+        .profile .avatar {
+
+            width: 85px; height: 85px;
+
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+
+            border-radius: 50%; margin: 0 auto 15px;
+
+            display: flex; align-items: center; justify-content: center;
+
+            font-size: 32px; font-weight: bold;
+
+            box-shadow: 0 0 25px var(--neon-blue);
+
+            border: 2px solid white;
+
+        }
+
+        .profile h1 { font-size: 24px; margin: 0; text-shadow: 0 0 10px var(--neon-blue); }
+
+        .profile p { font-size: 13px; color: #aaa; margin-top: 5px; }
+
+        /* MENU SECTION */
+
+        .section-title {
+
+            font-size: 11px; font-weight: bold; color: var(--neon-blue);
+
+            text-align: left; margin: 25px 0 10px 5px;
+
+            letter-spacing: 2px; text-transform: uppercase;
+
+        }
+
+        .link-card {
+
+            background: var(--glass);
+
+            backdrop-filter: blur(15px);
+
+            -webkit-backdrop-filter: blur(15px);
+
+            border: 1px solid rgba(255,255,255,0.1);
+
+            padding: 15px; margin-bottom: 12px; border-radius: 16px;
+
+            display: flex; align-items: center; text-decoration: none;
+
+            color: white; transition: 0.3s;
+
+        }
+
+        .link-card i { font-size: 20px; width: 35px; color: var(--neon-blue); }
+
+        .link-card span { flex: 1; font-weight: 500; font-size: 15px; }
+
+        .link-card .badge { font-size: 10px; background: var(--neon-purple); padding: 2px 8px; border-radius: 10px; }
+
+        .link-card:hover {
+
+            transform: translateY(-3px);
+
+            background: rgba(255,255,255,0.1);
+
+            border-color: var(--neon-blue);
+
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+
+        }
+
+        /* PROMO MERAH */
+
+        .promo { border: 1.5px solid var(--laser-red) !important; animation: pulse 2s infinite; }
+
+        .promo i { color: var(--laser-red) !important; }
+
+        
+
+        @keyframes pulse {
+
+            0% { box-shadow: 0 0 0 0 rgba(255, 7, 58, 0.4); }
+
+            70% { box-shadow: 0 0 0 10px rgba(255, 7, 58, 0); }
+
+            100% { box-shadow: 0 0 0 0 rgba(255, 7, 58, 0); }
+
+        }
+
+        .footer { margin-top: 40px; font-size: 10px; color: #555; text-align: center; }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="stars-container"></div>
+
+    
+
+    <div class="container">
+
+        <div class="profile">
+
+            <div class="avatar">VH</div>
+
+            <h1>VynnHost Pro</h1>
+
+            <p>Admin Station • Security Level: Authorized</p>
+
+        </div>
+
+        <div class="section-title">Flash Sale Event</div>
+
+        <a href="https://wa.me/6285134770776?text=Order+Ptero+2GB" class="link-card promo">
+
+            <i class="fa-solid fa-bolt"></i>
+
+            <span>Panel Pterodactyl 2GB</span>
+
+            <span class="badge">Rp 1.500</span>
+
+        </a>
+
+        <div class="section-title">Hosting Services</div>
+
+        <a href="#" class="link-card">
+
+            <i class="fa-solid fa-server"></i>
+
+            <span>Sewa VPS Ubuntu</span>
+
+        </a>
+
+        <a href="#" class="link-card">
+
+            <i class="fa-solid fa-code"></i>
+
+            <span>Script Bot WhatsApp</span>
+
+        </a>
+
+        <div class="section-title">Partnership Program</div>
+
+        <a href="#" class="link-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>Pendaftaran Reseller</span>
+
+        </a>
+
+        <a href="#" class="link-card">
+
+            <i class="fa-solid fa-crown"></i>
+
+            <span>Owner Hosting Plan</span>
+
+        </a>
+
+        <div class="section-title">Communication</div>
+
+        <a href="https://wa.me/6285134770776" class="link-card">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <span>WhatsApp Admin</span>
+
+        </a>
+
+        <a href="https://t.me/VynnHost" class="link-card">
+
+            <i class="fa-brands fa-telegram"></i>
+
+            <span>Telegram Channel</span>
+
+        </a>
+
+        <div class="footer">
+
+            VynnHost Protocol © 2026<br>
+
+            Powered by HP Station | SMP Student Spirit 🗿
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // Animasi Bintang Sederhana
+
+        const container = document.querySelector('.stars-container');
+
+        for (let i = 0; i < 50; i++) {
+
+            const star = document.createElement('div');
+
+            star.style.position = 'absolute';
+
+            star.style.width = '2px';
+
+            star.style.height = '2px';
+
+            star.style.background = 'white';
+
+            star.style.top = Math.random() * 100 + '%';
+
+            star.style.left = Math.random() * 100 + '%';
+
+            star.style.opacity = Math.random();
+
+            container.appendChild(star);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
